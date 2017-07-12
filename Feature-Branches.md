@@ -1,0 +1,54 @@
+# Feature Branches
+Feature branches refer to any branch that branches off of [[development|Development Branch]] and matches any of the following use cases.
+* adding a new feature
+* updating a current feature
+* removing a feature
+* creating experiments that may not necessarily be added to the project
+
+## Implementation
+Before a feature branch is fully implemented with the [[master branch|Master Branch]], it must first be applied to a [[release branch|release branch]].
+
+## Naming
+All feature branch names will begin with the group-token **`feat/`** and be followed by an [approved prefix](#prefixes) and then either a short name describing the feature or a [custom group-token](#custom_Group_Tokens).
+
+### Prefixes
+All branch names should include a prefix to describe the purpose of the feature. Below is a list of approved prefixes.
+* **`add-`** : identifies a feature branch that _adds_ a feature
+* **`updt-`** : identifies a feature branch that _updates_ a feature. This is useful for features whose original feature branches were deleted, or have already been merged with the master branch.
+* **`rmv-`** : identifies a feature branch that _removes_ a feature.
+* **`exp-`** : identifies a feature branch that _experiments_ with creating a new feature without plans of implementation.
+
+### Custom Group-Tokens
+Using another group-token after **`feat/`** indicates that this feature branch will include a group of other feature branches. The name of the custom group-token use [lower camel case](https://en.wikipedia.org/wiki/Camel_case) and end with a forward slash, e.g., **`featureName/`**.
+
+If **`feat/`** is followed by another group-token, then that group-token **MUST** be followed by a description of the feature. This means that a maximum of 2 group-tokens (one being **`feat/`** and the other being the custom group-token) should be used within a single branch name.
+
+_**Note:** Failing to follow a custom group-token with a feature description will prevent you from creating branches of this type in the future. For example, if you create a branch named `feat/add-eventsPage/`, you will not be able to create another branch called `feat/add-eventsPage/feed`._
+
+If a custom group-token is used, it may be helpful to create a local, master branch for that group token to centralize associated branches, i.e., **`feat/prefix-groupTokenName/master`**.
+
+## Naming Examples
+### Example 1: Adding a Module
+Say we wanted to create a new module for displaying a single news item; this module will be used in multiple areas throughout our project. Due to its flexibility and lack of associated modules, it's fair to say that this won't necessarily belong with a group of other feature branches.
+
+Therefore, we could name this branch **`feat/add-newsItem`**.
+
+### Example 2: Adding a New Template
+Say we were planning on creating a completely new template used for displaying a directory of employees. There are quite a few elements that would be a part of this new feature: a list of employees without images, a list of employees with images, individual employee pages, etc. Due to the multiple sub-features part of this new feature, there are quite a few ways that the branches could be named.
+
+#### Method 1: Use a Custom Group-Token
+This method is recommended if the implemented features are isolated from other feature branches. We could create the custom group-token, **`pageDirectory/`** and use the following branch names:
+* **`feat/add-directory/master`** : local, master branch used to centralize the various sub-features.
+* **`feat/add-directory/listImage`** : branch used to implement the list of employees that uses images.
+* **`feat/add-directory/listNoImage`** : branch used to implement the list of employees that does not use images.
+* **`feat/add-directory/individual`** : branch used to implement the individual employee page.
+
+Once each sub-feature is finished, they could be combined into the local, master branch to see how they work together. Then, from that master branch, they could be implemented into the development branch.
+
+#### Method 2: Without a Custom Group-Token
+This method is recommended if the implemented features will be used in other potential features branches. We could simply create branches that only describe the specific feature that is being implemented. The branch names could include:
+* **`feat/add-directoryListImages`** : branch used to implement the list of employees that use images.
+* **`feat/add-directoryListNoImages`** : branch used to implement the list of employees that does not use images.
+* **`feat/add-directoryIndividual`** : branch used to implement the individual employee page.
+
+Once each sub-feature is finished, they could be combined into the development branch to see how they work with other features.
