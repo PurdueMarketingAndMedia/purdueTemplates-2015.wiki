@@ -6,7 +6,7 @@ Feature branches refer to any branch that branches off of [[development|Developm
 * creating experiments that may not necessarily be added to the project
 
 ## Implementation
-Before a feature branch is fully implemented with the [[master branch|Master Branch]], it must first be applied to a [[release branch|release branch]].
+Before a feature branch is merged with the [[master branch|Master Branch]], it must first be merged to a [[release branch|release branch]].
 
 ## Naming
 All feature branch names will begin with the group-token **`feat/`** and be followed by an [approved prefix](#prefixes) and then either a short name describing the feature or a [custom group-token](#custom_Group_Tokens).
@@ -19,7 +19,7 @@ All branch names should include a prefix to describe the purpose of the feature.
 * **`exp-`** : identifies a feature branch that _experiments_ with creating a new feature without plans of implementation.
 
 ### Custom Group-Tokens
-Using another group-token after **`feat/`** indicates that this feature branch will include a group of other feature branches. The name of the custom group-token use [lower camel case](https://en.wikipedia.org/wiki/Camel_case) and end with a forward slash, e.g., **`featureName/`**.
+Using another group-token after **`feat/`** indicates that this feature branch will include a group of other feature branches. The name of the custom group-token uses [lower camel case](https://en.wikipedia.org/wiki/Camel_case) and ends with a forward slash, e.g., **`featureName/`**.
 
 If **`feat/`** is followed by another group-token, then that group-token **MUST** be followed by a description of the feature. This means that a maximum of 2 group-tokens (one being **`feat/`** and the other being the custom group-token) should be used within a single branch name.
 
@@ -34,21 +34,21 @@ Say we wanted to create a new module for displaying a single news item; this mod
 Therefore, we could name this branch **`feat/add-newsItem`**.
 
 ### Example 2: Adding a New Template
-Say we were planning on creating a completely new template used for displaying a directory of employees. There are quite a few elements that would be a part of this new feature: a list of employees without images, a list of employees with images, individual employee pages, etc. Due to the multiple sub-features part of this new feature, there are quite a few ways that the branches could be named.
+Say we were planning on creating a completely new template used for displaying a directory of employees. There are quite a few elements that would be a part of this new feature: a list of employees without images, a list of employees with images, individual employee pages, etc. Due to the multiple sub-features belonging to this new feature, there are quite a few ways that the branches could be named.
 
-#### Method 1: Use a Custom Group-Token
-This method is recommended if the implemented features are isolated from other feature branches. We could create the custom group-token, **`pageDirectory/`** and use the following branch names:
-* **`feat/add-directory/master`** : local, master branch used to centralize the various sub-features.
-* **`feat/add-directory/listImage`** : branch used to implement the list of employees that uses images.
-* **`feat/add-directory/listNoImage`** : branch used to implement the list of employees that does not use images.
-* **`feat/add-directory/individual`** : branch used to implement the individual employee page.
+#### Method 1: With a Custom Group-Token
+This method is recommended if the implemented features are isolated from other feature branches. We could create the custom group-token, **`directory/`** and use the following branch names:
+* **`feat/add-dir/master`** : local, master branch used to centralize the various sub-features.
+* **`feat/add-dir/listImage`** : branch used to implement the list of employees that uses images.
+* **`feat/add-dir/listNoImage`** : branch used to implement the list of employees that does not use images.
+* **`feat/add-dir/individual`** : branch used to implement the individual employee page.
 
-Once each sub-feature is finished, they could be combined into the local, master branch to see how they work together. Then, from that master branch, they could be implemented into the development branch.
+Once each sub-feature is finished, they could be merged into the local, master branch. Then, from that master branch, they could be merged into the development branch.
 
 #### Method 2: Without a Custom Group-Token
-This method is recommended if the implemented features will be used in other potential features branches. We could simply create branches that only describe the specific feature that is being implemented. The branch names could include:
-* **`feat/add-directoryListImages`** : branch used to implement the list of employees that use images.
-* **`feat/add-directoryListNoImages`** : branch used to implement the list of employees that does not use images.
-* **`feat/add-directoryIndividual`** : branch used to implement the individual employee page.
+This method is recommended if the implemented features will be used in other feature branches. We could simply create branches that only describe the specific feature that is being implemented. The branch names could include:
+* **`feat/add-dirListImages`** : branch used to implement the list of employees that use images.
+* **`feat/add-dirListNoImages`** : branch used to implement the list of employees that does not use images.
+* **`feat/add-dirIndividual`** : branch used to implement the individual employee page.
 
-Once each sub-feature is finished, they could be combined into the development branch to see how they work with other features.
+Once each sub-feature is finished, they could be merged into the development branch to be implemented with other features.
