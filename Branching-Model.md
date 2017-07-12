@@ -10,5 +10,5 @@ As stated in the articles above, the Gitflow branching model calls for the follo
 * [[Master|Master Branch]]
 * [[Development|Development Branch]]
 * [[Features|Feature Branches]]
-* [[Releases|Release Branches]]
 * [[Maintenance (Hot fixes)|Maintenance Branches]]
+* [[Releases|Release Branches]]
