@@ -1,0 +1,6 @@
+* [[Branching Model|Branching Model]]
+    * [[Master Branch|Master Branch]]
+    * [[Development Branch|Development Branch]]
+    * [[Feature Branches|Feature Branches]]
+    * [[Release Branches|Release Branches]]
+    * [[Maintenance Branches|Maintenance Branches]]
