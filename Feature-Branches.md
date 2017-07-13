@@ -1,12 +1,16 @@
 # Feature Branches
-Feature branches refer to any branch that branches off of [[development|Development Branch]] and matches any of the following use cases.
+
+## Overview
+* group-token : `feat/` (see ["Naming" section](#naming))
+* branches from : [[development|Development Branch]]
+* merges into: [[development|Development Branch]]
+
+## Description
+Feature branches match any of the following use cases:
 * adding a new feature
 * updating a current feature
 * removing a feature
-* creating experiments that may not necessarily be added to the project
-
-## Implementation
-Before a feature branch is merged with the [[master branch|Master Branch]], it must first be merged to a [[release branch|release branch]].
+* creating experiments that may or may not necessarily be added to the project
 
 ## Naming
 All feature branch names will begin with the group-token **`feat/`** and be followed by an [approved prefix](#prefixes) and then either a short name describing the feature or a [custom group-token](#custom_Group_Tokens).
@@ -52,3 +56,6 @@ This method is recommended if the implemented features will be used in other fea
 * **`feat/add-dirIndividual`** : branch used to implement the individual employee page.
 
 Once each sub-feature is finished, they could be merged into the development branch to be implemented with other features.
+
+## Implementation
+Once a feature is finished, it can be merged into the [[development branch|Development Branch]] where it will eventually be included in a [[release|Release Branches]].
