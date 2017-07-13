@@ -41,7 +41,7 @@ Therefore, we could name this branch **`feat/add-newsItem`**.
 Say we were planning on creating a completely new template used for displaying a directory of employees. There are quite a few elements that would be a part of this new feature: a list of employees without images, a list of employees with images, individual employee pages, etc. Due to the multiple sub-features belonging to this new feature, there are quite a few ways that the branches could be named.
 
 #### Method 1: With a Custom Group-Token
-This method is recommended if the implemented features are isolated from other feature branches. We could create the custom group-token, **`directory/`** and use the following branch names:
+This method is recommended if the implemented features are isolated from other feature branches. We could create the custom group-token, **`dir/`** and use the following branch names:
 * **`feat/add-dir/master`** : local, master branch used to centralize the various sub-features.
 * **`feat/add-dir/listImage`** : branch used to implement the list of employees that uses images.
 * **`feat/add-dir/listNoImage`** : branch used to implement the list of employees that does not use images.
