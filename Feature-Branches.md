@@ -13,7 +13,7 @@ Feature branches match any of the following use cases:
 * creating experiments that may or may not necessarily be added to the project
 
 ## Naming
-All feature branch names will begin with the group-token **`feat/`** and be followed by an [approved prefix](#prefixes) and then either a short name describing the feature or a [custom group-token](#custom_Group_Tokens).
+All feature branch names will begin with the group-token **`feat/`** and be followed by an [approved prefix](#prefixes) and then either a short name describing the feature or a [custom group-token](#custom Group Tokens).
 
 ### Prefixes
 All branch names should include a prefix to describe the purpose of the feature. Below is a list of approved prefixes.
