@@ -8,7 +8,7 @@ You can implement Champion one of two ways. Either 1) include the font CSS withi
 
 Include the following stylesheet in the `<head>` element of your page(s):
 
-```<link rel="stylesheet" type="text/css" href="https://www.purdue.edu/purdue/fonts/HCo_fonts.css" />```
+```<link rel="stylesheet" type="text/css" href="https://www.purdue.edu/purdue/fonts/champion-all.css" />```
 
 This will load the following fonts onto your page:
 - Champion Bantamweight
