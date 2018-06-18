@@ -21,7 +21,7 @@ This will load the following fonts onto your page:
 Once you have implemented the fonts to your desired page(s), you should be able to apply it to various elements via CSS:
 ```
 .exampleSelector {
-  font-family: “Champion Middleweight”, “fallback”, etc.
+  font-family: "Champion Middleweight", "fallback", etc.
 }
 ```
 
@@ -36,19 +36,19 @@ You can also selectively add the associated [partials](https://github.com/Purdue
 
 ### Font-Family Values
 The following names are valid font-family values:
-- “Champion Bantamweight”
-- “Champion-HTC-Bantamweight”
-- “Champion Featherweight”
-- “Champion-HTC-Featherweight”
-- “Champion Lightweight”
-- “Champion-HTC-Lightweight”
-- “Champion Welterweight”
-- “Champion-HTC-Welterweight”
-- “Champion Middleweight”
-- “Champion-HTC-Middleweight”
-- “Champion Heavyweight”
-- “Champion-HTC-Heavyweight
+- "Champion Bantamweight"
+- "Champion-HTC-Bantamweight"
+- "Champion Featherweight"
+- "Champion-HTC-Featherweight"
+- "Champion Lightweight"
+- "Champion-HTC-Lightweight"
+- "Champion Welterweight"
+- "Champion-HTC-Welterweight"
+- "Champion Middleweight"
+- "Champion-HTC-Middleweight"
+- "Champion Heavyweight"
+- "Champion-HTC-Heavyweight"
  
-**Note:** Font-family names that begin with “Champion-HTC” are included to mimic output from some desktop design software, such as Adobe Illustrator. This makes it easy to build and use SVGs without the hassle of renaming desktop fonts that don’t match the associated web-font name. Trust us, we were excited about this.
+**Note:** Font-family names that begin with "Champion-HTC" are included to mimic output from some desktop design software, such as Adobe Illustrator. This makes it easy to build and use SVGs without the hassle of renaming desktop fonts that don’t match the associated web-font name. Trust us, we were excited about this.
  
 [Learn more about the font.](https://www.typography.com/fonts/champion-gothic/overview/)
