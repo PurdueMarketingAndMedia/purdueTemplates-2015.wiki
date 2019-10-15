@@ -22,6 +22,13 @@ All branch names should include a prefix to describe the purpose of the feature.
 * **`rmv-`** : identifies a feature branch that _removes_ a feature.
 * **`exp-`** : identifies a feature branch that _experiments_ with creating a new feature without plans of implementation.
 
+### Suffix
+If the feature branch would reference or pertain to an open issue, then you should reference said issue with the issue's correlating number.
+
+***For Example***: issue #213 suggests adding a new button component setting, so my branch would be something like `feat/add-button-setting-213`.
+
+This makes it easy to keep concise branch names and be able to repeat similar branch names that will still be distinguishable by checking the referenced issue.
+
 ### Custom Group-Tokens
 Using another group-token after **`feat/`** indicates that this feature branch will include a group of other feature branches. The name of the custom group-token uses [lower camel case](https://en.wikipedia.org/wiki/Camel_case) and ends with a forward slash, e.g., **`featureName/`**.
 
