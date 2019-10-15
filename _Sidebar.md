@@ -4,5 +4,4 @@
     * [[Feature Branches|Feature Branches]]
     * [[Maintenance Branches|Maintenance Branches]]
     * [[Release Branches|Release Branches]]
-* [[Purdue Templates v1.6|Purdue Templates v1.6]]
 * [[Using our Web Font "Champion"|Using our Web Font "Champion"]]
